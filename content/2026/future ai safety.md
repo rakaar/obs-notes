@@ -14,5 +14,11 @@
 	2. deception
 	3. eval awareness
 
+## interp based problem
+- we try to get some values into AI (RLHF, CLAIF)
+- RL pressure vipes out or changes the personality?
+- Interpretability can help us check what values are now encoded in model after training.  
+- ARC's approach now makes more sense - u want to infer some representations/values based on weights
+
 # Economics
 - developing nations impact. unequal distriubiton of fruits. open source intelligence might not rescue. might destroy world if alignment problem is not solved
