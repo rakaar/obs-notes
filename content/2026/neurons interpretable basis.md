@@ -1,0 +1,4 @@
+https://www.goodfire.com/research/neurons-as-an-interpretable-basis
+## interesting behavior of q3, gate and up both neg
+> In the course of running benchmark experiments on sparsified models (top-64 and top-32, without additional fine-tuning), we observed that reasoning sometimes became uncalibrated, containing frequent loops and self-checks. In some benchmarks, the model did not reason at all (where the original model did). We discovered that patching Q3 activations back to the model restored both reasoning and accuracy, even to the top-32 sparse model. But this is not the end of the story: reversing the sequence of Q3 activations (tokenwise) also restored reasoning and accuracy. Even patching in the Q3 sequence, token by token, from an entirely different prompt to a target prompt, _also_ restored reasoning and accuracy.
+
